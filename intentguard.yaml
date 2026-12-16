@@ -1,0 +1,32 @@
+version: 1
+
+intents_dir: intents
+lockfile: intent.lock.json
+proposals_dir: .intentguard/proposals
+audit_log: .intentguard/audit.jsonl
+
+protected_paths:
+  - "intents/**"
+  - "policies/**"
+  - "intentguard.yaml"
+  - "intent.lock.json"
+  - ".agents/hooks.json"
+  - ".agents/rules/intentguard.md"
+
+hook:
+  mode: deny
+
+evidence:
+  probes:
+    - name: pcapsule-lifecycle
+      command: "go run ./cmd/pcapsule-probe"
+      output_path: artifacts/pcapsule_probe.json
+    - name: go-tests
+      command: "go test -count=1 -json ./..."
+      output_path: artifacts/tests/go_test.json
+  runtime_globs:
+    - "artifacts/*.json"
+  test_globs:
+    - "artifacts/tests/*.json"
+  repo_config_globs:
+    - "examples/**/capsule.yaml"

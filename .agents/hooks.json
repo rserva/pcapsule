@@ -1,0 +1,16 @@
+{
+  "intentguard-protection": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "intentguard hook pre-tool-use",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
