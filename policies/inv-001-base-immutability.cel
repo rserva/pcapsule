@@ -1,0 +1,10 @@
+has(evidence.runtime.pcapsule_probe) &&
+has(evidence.runtime.pcapsule_probe.jrn_001) &&
+evidence.runtime.pcapsule_probe.jrn_001.base_sha_before != "" &&
+evidence.runtime.pcapsule_probe.jrn_001.base_sha_before == evidence.runtime.pcapsule_probe.jrn_001.base_sha_after &&
+evidence.runtime.pcapsule_probe.jrn_001.pre_tool_use_base_write_decision == "deny" &&
+has(evidence.tests.go_test) &&
+has(evidence.tests.go_test.events) &&
+size(evidence.tests.go_test.events) > 0 &&
+evidence.tests.go_test.events.exists(e, has(e.Action) && e.Action == "pass") &&
+evidence.tests.go_test.events.all(e, !has(e.Action) || e.Action != "fail")

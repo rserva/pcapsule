@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-14T20:43:00Z",
+  "updated_by": "ryans",
+  "reason": "",
+  "files": {
+    ".agents/hooks.json": {
+      "sha256": "80e721dff9cb5b2b45e57ba5d81a8081337232fc59527d7cbc10921cc7acd71e",
+      "kind": "hook",
+      "size": 270
+    },
+    ".agents/rules/intentguard.md": {
+      "sha256": "f22a7ced81a2745492c557a8ba19ff834389537b593d0b0b76987c5100ca3ecc",
+      "kind": "rule",
+      "size": 917
+    },
+    "intentguard.yaml": {
+      "sha256": "e1ccfaf63d0284097daae0ca223cea96aa549000183b311a3bced3a4be4b3eff",
+      "kind": "config",
+      "size": 715
+    },
+    "intents/invariants/INV-001-base-immutability.md": {
+      "sha256": "387dca01b48ec3f35243abc3ca4d90f4f68a46a378aea3308dfe6b086a348b96",
+      "kind": "intent",
+      "size": 3955
+    },
+    "intents/invariants/INV-002-overlay-isolation-clean-unmount.md": {
+      "sha256": "38fc335244c8aa7f0b37781000fa7a8f545f2503af707d8693b674cc74461a3a",
+      "kind": "intent",
+      "size": 8735
+    },
+    "intents/invariants/INV-003-promotion-leak-gate.md": {
+      "sha256": "142d0ff745e205ebcad8a2bedaff9ec424c4f08e52c5f68fb2ff408bf16e7914",
+      "kind": "intent",
+      "size": 10044
+    },
+    "intents/invariants/INV-004-portable-licensed-manifests.md": {
+      "sha256": "280277c6e442746cedebd4fe9cd784188fa67d9b3051687157dcfb6a2c6faa24",
+      "kind": "intent",
+      "size": 15889
+    },
+    "intents/invariants/INV-005-security-boundaries.md": {
+      "sha256": "d3ae54de3b17c5db1213b6d095493fe37f7f70974ab2e9819bb5ff3254067fd4",
+      "kind": "intent",
+      "size": 10617
+    },
+    "intents/journeys/JRN-001-mount-work-unmount.md": {
+      "sha256": "ec3388d6197da751e237c1675e26da9df738ff5caabe8d0c3530eed440d42129",
+      "kind": "intent",
+      "size": 11924
+    },
+    "intents/journeys/JRN-002-distill-and-promote.md": {
+      "sha256": "1f80f2ed15be85012500c3b10b929762f353f03d271e27098e6b979fee71462e",
+      "kind": "intent",
+      "size": 10384
+    },
+    "policies/inv-001-base-immutability.cel": {
+      "sha256": "9df7ca80bb742df719c1a2c0970dd2985995fec54e263e902695e498beed5684",
+      "kind": "policy",
+      "size": 622
+    },
+    "policies/inv-002-overlay-unmount.rego": {
+      "sha256": "8d8be8717eba7e20b6f794b52bd358e817a3ddfc4a3390981c543238a3c4936c",
+      "kind": "policy",
+      "size": 2794
+    },
+    "policies/inv-003-promote-gate.rego": {
+      "sha256": "6c37c3f1d4554662782cc723b394f2119c5d6fcf75e5a420db197e6342ee8bbc",
+      "kind": "policy",
+      "size": 3355
+    },
+    "policies/inv-004-manifest-hygiene.rego": {
+      "sha256": "727e54f94eff73affec296192e40bdecc56ee1e03eaaf78bf8cc5d454b4bedf2",
+      "kind": "policy",
+      "size": 4386
+    },
+    "policies/inv-005-security-boundaries.rego": {
+      "sha256": "df062f7c30cc61be11be31885836f9144138d19212ed8cfd30213e4d592c6987",
+      "kind": "policy",
+      "size": 6051
+    },
+    "policies/jrn-001-lifecycle.rego": {
+      "sha256": "a9f999e8ca67fb4a32c370dd00d52b16ace99d4407bf285dd572a10e2c164d75",
+      "kind": "policy",
+      "size": 3751
+    },
+    "policies/jrn-002-promote.rego": {
+      "sha256": "55f95a01aeb06d3ff9513b45abae2ae5e8f5bfb87757820c81a42e165737eb67",
+      "kind": "policy",
+      "size": 3755
+    }
+  }
+}

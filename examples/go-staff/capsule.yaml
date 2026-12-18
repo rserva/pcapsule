@@ -1,0 +1,23 @@
+version: 1
+name: go-staff
+license:
+  id: pcapsule-revocable-bgip-1.0
+  owner: "@rserva"
+  terms:
+    allow_copy: false
+    allow_retain_after_unmount: false
+    allow_redistribution: false
+    allow_model_training: false
+    outputs_belong_to_host: true
+rules:
+  - rules/AGENTS.md
+skills:
+  - skills
+memory_dir: memory
+capabilities:
+  - repo.read
+  - tests.run
+promote:
+  denylist:
+    - AcmeCorp
+    - internal.acme.local
